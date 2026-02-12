@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aura Wellness &amp; Beauty - User Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#19e6c4",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#11211e",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 min-h-screen">
+<div class="flex min-h-screen">
+<!-- Sidebar Navigation -->
+<aside class="w-72 bg-white dark:bg-background-dark border-r border-slate-200 dark:border-slate-800 sticky top-0 h-screen flex flex-col p-6">
+<div class="flex items-center gap-3 mb-10 px-2">
+<div class="w-10 h-10 bg-primary flex items-center justify-center rounded-lg">
+<span class="material-icons text-white">spa</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white uppercase">Aura</h1>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-primary/10 text-primary font-bold" href="#">
+<span class="material-icons">person</span>
+<span>Profile Overview</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-icons">event_note</span>
+<span>My Bookings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-icons">photo_library</span>
+<span>Inspiration Gallery</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-icons">card_membership</span>
+<span>Loyalty Rewards</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-icons">settings</span>
+<span>Preferences</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-slate-100 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-opacity-90 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-primary/20 transition-all">
+<span class="material-icons text-sm">add</span>
+                    Book Appointment
+                </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto">
+<!-- Header Section -->
+<header class="bg-white dark:bg-background-dark border-b border-slate-200 dark:border-slate-800 p-8">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="flex items-center gap-6">
+<div class="relative">
+<img alt="User" class="w-24 h-24 rounded-full object-cover border-4 border-primary/20" data-alt="Portrait of a smiling elegant woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTSzoG8Owk3L574FAoUUC6hR2JxNeklS8S1VAqykDrnjL59JjNs9DiNt8AhpeURLy5IeUgmocrY0hjk-trQWZjHJlzUWsnwIZX2PSrU-92Oqs3Ae-_ny6xb2XGJNPF3LYFCglHWysoNLtRXlqgxPaBGixJ8af7EMU1ohc2yR1mVwlF5s25CFNihrIdrhNo2EsC0Nq4fuynseNDyP5slP9KXEPtm9_BLYT9-9zKw8VgyMufA0gfuR6JhPqCq_rYHq0PIXUcByDPKbeZ"/>
+<div class="absolute bottom-0 right-0 w-6 h-6 bg-primary border-4 border-white dark:border-background-dark rounded-full"></div>
+</div>
+<div>
+<h2 class="text-3xl font-extrabold text-slate-900 dark:text-white">Elena Rodriguez</h2>
+<p class="text-slate-500 flex items-center gap-2 mt-1">
+<span class="material-icons text-sm">verified</span>
+                                Gold Tier Member since 2022
+                            </p>
+<div class="flex gap-4 mt-3">
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-full text-xs font-semibold uppercase tracking-wider">Sensitive Skin</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-full text-xs font-semibold uppercase tracking-wider">Aromatherapy Fan</span>
+</div>
+</div>
+</div>
+<!-- Loyalty Tracker Card -->
+<div class="w-full md:w-80 bg-slate-50 dark:bg-slate-800/50 p-6 rounded-2xl border border-slate-200/50 dark:border-slate-700/50">
+<div class="flex justify-between items-end mb-2">
+<span class="text-sm font-bold text-slate-600 dark:text-slate-400">Loyalty Points</span>
+<span class="text-2xl font-black text-primary">850<span class="text-sm text-slate-400 font-medium">/1000</span></span>
+</div>
+<div class="w-full h-2.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden mb-3">
+<div class="h-full bg-primary" style="width: 85%"></div>
+</div>
+<p class="text-xs text-slate-500">150 more points for a complimentary Facial Express!</p>
+<a class="inline-block mt-3 text-xs font-bold text-primary hover:underline uppercase tracking-tighter" href="#">Redeem Rewards</a>
+</div>
+</div>
+</header>
+<div class="p-8 max-w-6xl mx-auto space-y-12">
+<!-- Appointments Section -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+<span class="material-icons text-primary">calendar_today</span>
+                            Upcoming Appointments
+                        </h3>
+<a class="text-primary font-bold text-sm hover:underline" href="#">View All History</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Appointment Card 1 -->
+<div class="bg-white dark:bg-background-dark p-5 rounded-2xl border border-slate-200 dark:border-slate-800 flex gap-5 group hover:border-primary/50 transition-all">
+<div class="w-20 h-24 bg-primary/5 rounded-xl flex flex-col items-center justify-center border border-primary/10">
+<span class="text-xs font-bold text-primary uppercase">Oct</span>
+<span class="text-2xl font-black text-slate-800 dark:text-white">24</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-lg text-slate-900 dark:text-white">Deep Tissue Massage</h4>
+<span class="px-2 py-1 bg-green-100 dark:bg-green-900/30 text-green-600 text-[10px] font-bold rounded uppercase">Confirmed</span>
+</div>
+<p class="text-slate-500 text-sm mt-1">with Sarah Jenkins • 90 Minutes</p>
+<div class="flex items-center gap-4 mt-4">
+<div class="flex items-center gap-1 text-xs text-slate-400">
+<span class="material-icons text-sm">schedule</span>
+                                        14:30 PM
+                                    </div>
+<button class="ml-auto text-xs font-bold text-slate-400 hover:text-red-500 transition-colors">Reschedule</button>
+</div>
+</div>
+</div>
+<!-- Appointment Card 2 -->
+<div class="bg-white dark:bg-background-dark p-5 rounded-2xl border border-slate-200 dark:border-slate-800 flex gap-5 group hover:border-primary/50 transition-all">
+<div class="w-20 h-24 bg-primary/5 rounded-xl flex flex-col items-center justify-center border border-primary/10">
+<span class="text-xs font-bold text-primary uppercase">Nov</span>
+<span class="text-2xl font-black text-slate-800 dark:text-white">02</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-lg text-slate-900 dark:text-white">HydraFacial Luxe</h4>
+<span class="px-2 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-600 text-[10px] font-bold rounded uppercase">Pending</span>
+</div>
+<p class="text-slate-500 text-sm mt-1">with Dr. Michael Chen • 60 Minutes</p>
+<div class="flex items-center gap-4 mt-4">
+<div class="flex items-center gap-1 text-xs text-slate-400">
+<span class="material-icons text-sm">schedule</span>
+                                        11:00 AM
+                                    </div>
+<button class="ml-auto text-xs font-bold text-slate-400 hover:text-red-500 transition-colors">Reschedule</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+<div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2 mb-1">
+<span class="material-icons text-primary">auto_awesome</span>
+                                Salon Inspiration
+                            </h3>
+<p class="text-slate-500 text-sm">Explore our latest work and signature styles</p>
+</div>
+<div class="flex gap-2">
+<button class="px-4 py-2 text-xs font-bold rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900">All Work</button>
+<button class="px-4 py-2 text-xs font-bold rounded-full bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-100 transition-colors">Skincare</button>
+<button class="px-4 py-2 text-xs font-bold rounded-full bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-100 transition-colors">Nails</button>
+<button class="px-4 py-2 text-xs font-bold rounded-full bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-100 transition-colors">Hair</button>
+</div>
+</div>
+<div class="gallery-grid">
+<!-- Gallery Item 1 -->
+<div class="group relative rounded-2xl overflow-hidden aspect-square">
+<img alt="Skincare Treatment" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Luxury facial treatment application with serum" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_JFjTzOr0RgR2paXzsaG3UwHND0MZcXaueR3Vn5WaTQrz2qsSPjIAWB_BvfDnB_tNwyRLA2T5BmOm6x_JaoxONPmfI3QneuwfbcnM9w66oTP8dcD9cj5gvVirWvud0fC-x-NDZthi4eq3ATtzSdDaRpwwpd4pVtcd7Gi0oOTFgzeZuVJ6bEkUkutsym27PP0OGLo5niEwmymConVdlL5F2pAoqdA6LLD67cmF9cN-LeK7ZvA13C5Y8zJ5YAHaq-RVtUYmFv9cM0jX"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<p class="text-white font-bold text-lg">Oxygen Infusion Facial</p>
+<p class="text-primary text-sm font-medium">Skincare Specialists</p>
+</div>
+</div>
+<!-- Gallery Item 2 -->
+<div class="group relative rounded-2xl overflow-hidden aspect-square">
+<img alt="Nail Art" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Minimalist elegant matte nail design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7NgD667xl6x4NrvRfPP48jYUc-1THEkMHqUYoEQlgV5JtmwWl99XV8Xwku1RS-mA5v-9HqAgqP1geFTJM1C0PeLcv6-AImrW8M1x_GXoejJpHibB7euDA5Ye7xCZLsAEDJ7cHuzSXqnx44vl6IWwPEa_EZNsgTwstJ_uFI9x2rpnrYwtfQOHi6KBzRRm5th8qKYLUuIKoD8eZTyK1KLb9J63VeaOsZXZcnLvoVWVYKeogXuAIlUkv0eRoqfOhu0GcLjorFDzX2GER"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<p class="text-white font-bold text-lg">Minimalist Matte Set</p>
+<p class="text-primary text-sm font-medium">Nail Artistry</p>
+</div>
+</div>
+<!-- Gallery Item 3 -->
+<div class="group relative rounded-2xl overflow-hidden aspect-square">
+<img alt="Salon Interior" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Modern luxury spa interior lounge area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsq7c0LdqV5-tLkg_NMPZD0FeSqw3bAxO-EcLNpK1g4wMT8gFWs4vBcK4Yp10EmeW-foN2eGSxdgiCWlKQkGISEWXDQYuvkyDJ1IxKYFQp0nU2BqPkQSA_y_bohWitfUW9kN1PNF1Oz8g9TvU83k2oqt8kVu-9618ZgrtMNcgSDAoxYPJNBQxU_KlUj0ld1vuVIexbTkiojv9Voka2UR3SWJF0e-zybntDWCgE50G67uph0lSDsUyOFta8zr0josbkAZqmYMXub4QX"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<p class="text-white font-bold text-lg">The Zen Lounge</p>
+<p class="text-primary text-sm font-medium">Studio Tour</p>
+</div>
+</div>
+<!-- Gallery Item 4 -->
+<div class="group relative rounded-2xl overflow-hidden aspect-square">
+<img alt="Facial Mask" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Application of organic gold leaf mask" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfiInD-5f8CYOjOhELm6aYN7DncmEL-4xi7kmxQf97S--pazsfghEZgIjnXVuUWvDrlTogSIYgGDoDlYaVEsrttXrNkUNGT9lLSMb8XyBo_2M-U2OriF3GEfZcXDo4Z2Rgf8ilCJRRqSn5L37iZ9dwZA9Z-x7dljaeHWT_1AUiX0m8HO6cWorJnYJ1onkL7LsntArbOMGhmZ7lSNboCKmXtQMNONxRAqBFJJWo7dNVzULErZu_7mNmY0zzgj9uYLx6QyAtyAWsIG6G"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<p class="text-white font-bold text-lg">24k Gold Mask Ritual</p>
+<p class="text-primary text-sm font-medium">Premium Skincare</p>
+</div>
+</div>
+<!-- Gallery Item 5 -->
+<div class="group relative rounded-2xl overflow-hidden aspect-square">
+<img alt="Hair Styling" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Silk blowout hair styling results" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCufohSa2-Qfoe_acbRARmGnlzpZtqHKESPjV-n72W21fvNjoPEE6zQ2JMYufR9FYVU534itVCF5DawtoO1kAci6CvlKabK4yhSYEUZ4AoRiVuYW6ccVPSVr5z2IyhPbDcVMf_V_AwhTds76C7fN4z40b9ZRgMuXK6wpBwNGvcIded_CDjBMnrGQnbe6Ybz_jJ3yfK6vGDVopi2UnOgM4uTyLA7K0mZI8AzrrnnuZv6pUBsCPCga5wHN3uti_IoWwvZ3NBj-EN73Uht"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<p class="text-white font-bold text-lg">Silk Blowout</p>
+<p class="text-primary text-sm font-medium">Hair Studio</p>
+</div>
+</div>
+<!-- Gallery Item 6 -->
+<div class="group relative rounded-2xl overflow-hidden aspect-square">
+<img alt="Massage" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Hot stone massage therapy session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP_SVFahgkSRTit9E5zQrvblVI0W6ne6dnlhYihsrXsBPStzZYb8UtwaZNvH-URlBNel8o0r8hwJBI0ohpXdxARKcDe11EpToDIv4Sdxj_xN0OaibWo6eP3knnUniDECyEcFmb2hjOrgyWMzr4lOjvyVJMtEnpm3XIc4d7kzi4HLRL6kz1vZNfDp0QItE-14RvCCOutEzbdXOYrJ5bkm_qV5xM_W5d8h70Pr6H6oAa5LOWgXDtyKa9Yugfxuq8MDtofnhu4zL4guon"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<p class="text-white font-bold text-lg">Hot Stone Therapy</p>
+<p class="text-primary text-sm font-medium">Wellness Center</p>
+</div>
+</div>
+</div>
+<div class="mt-10 text-center">
+<button class="px-8 py-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-50 transition-colors shadow-sm">
+                            Load More Inspiration
+                        </button>
+</div>
+</section>
+</div>
+<!-- Footer -->
+<footer class="mt-12 border-t border-slate-200 dark:border-slate-800 py-10 bg-white/50 dark:bg-background-dark/50">
+<div class="max-w-6xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-slate-500 text-sm italic font-light">"Elegance is the only beauty that never fades." — Audrey Hepburn</p>
+<div class="flex gap-8">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-icons">facebook</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-icons">photo_camera</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-icons">public</span></a>
+</div>
+<div class="text-slate-400 text-xs">
+                        © 2024 Aura Wellness &amp; Beauty. All rights reserved.
+                    </div>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

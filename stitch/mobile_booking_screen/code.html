@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aura Wellness &amp; Beauty - Book Appointment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#19e6c4",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#11211e",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-100 min-h-screen flex items-center justify-center p-4">
+<!-- Mobile-Inspired Desktop Container -->
+<div class="max-w-md w-full bg-white dark:bg-slate-900 shadow-2xl rounded-xl overflow-hidden flex flex-col h-[850px] border border-slate-200 dark:border-slate-800">
+<!-- Header & Progress -->
+<header class="p-6 pb-2">
+<div class="flex items-center justify-between mb-6">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-primary/20 transition-colors">
+<span class="material-icons text-slate-600 dark:text-slate-300">arrow_back</span>
+</button>
+<div class="text-center">
+<h1 class="text-lg font-bold tracking-tight uppercase">Aura Wellness</h1>
+<p class="text-xs text-slate-400 dark:text-slate-500 font-medium">LUXURY BEAUTY CENTER</p>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
+<span class="material-icons text-slate-600 dark:text-slate-300">info_outline</span>
+</button>
+</div>
+<!-- Progress Bar -->
+<div class="space-y-2">
+<div class="flex justify-between text-[10px] uppercase tracking-widest font-bold text-slate-400 dark:text-slate-500">
+<span>Service</span>
+<span class="text-primary">Schedule</span>
+<span>Payment</span>
+</div>
+<div class="h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden flex">
+<div class="h-full bg-primary w-1/3 rounded-r-full"></div>
+<div class="h-full bg-primary w-1/3 border-l border-white dark:border-slate-900"></div>
+<div class="h-full bg-transparent w-1/3"></div>
+</div>
+<p class="text-xs font-semibold text-center mt-1">Step 2 of 3: Choose Date &amp; Time</p>
+</div>
+</header>
+<!-- Scrollable Content -->
+<main class="flex-1 overflow-y-auto px-6 py-4 custom-scrollbar">
+<!-- Professional Selector -->
+<section class="mb-8">
+<label class="block text-sm font-bold mb-3 text-slate-500 dark:text-slate-400">Select Specialist</label>
+<div class="relative">
+<button class="w-full flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-lg group hover:border-primary transition-all">
+<div class="flex items-center gap-3">
+<img alt="Specialist" class="w-10 h-10 rounded-full object-cover border-2 border-primary" data-alt="Portrait of a female beauty professional" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb41siYYAsVRuFtPo-8lLJKDGj_euldVJsjpekVITSdAjkzyaM_QYzWUU2IGcU6Rny1F5ZFlCUItHS4wBFcyyOzlNkGmvzPEgJ3Z8SeMQoG2T5o61-yrm0e_8YfIwjhiDlFb8KFRcWQZqxCJEqmqiahBmNoYGNiTsvFz5MR93CR8qKymyndXpz8z7kb2Wv-0oxuESdVrUyVvJQELB3Qa2dIW0R-8eSMFtgFaunAPajnZwn8btHvJSp3YlyCkh-LM7BCNBo3dNA7o4l"/>
+<div class="text-left">
+<p class="text-sm font-bold">Elena Rodriguez</p>
+<p class="text-[11px] text-slate-500 dark:text-slate-400">Senior Esthetician</p>
+</div>
+</div>
+<span class="material-icons text-slate-400 group-hover:text-primary">expand_more</span>
+</button>
+</div>
+</section>
+<!-- Horizontal Date Picker -->
+<section class="mb-8">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-sm font-bold text-slate-500 dark:text-slate-400">October 2023</h3>
+<button class="text-xs font-bold text-primary flex items-center gap-1">
+                        View Calendar <span class="material-icons text-xs">calendar_today</span>
+</button>
+</div>
+<div class="flex gap-3 overflow-x-auto pb-2 no-scrollbar">
+<!-- Day 1 (Inactive) -->
+<button class="flex-shrink-0 w-14 h-20 flex flex-col items-center justify-center rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 opacity-50 cursor-not-allowed">
+<span class="text-[10px] uppercase font-bold text-slate-400">Mon</span>
+<span class="text-lg font-bold">16</span>
+</button>
+<!-- Day 2 (Active) -->
+<button class="flex-shrink-0 w-14 h-20 flex flex-col items-center justify-center rounded-xl bg-primary shadow-lg shadow-primary/20 text-slate-900">
+<span class="text-[10px] uppercase font-bold opacity-70">Tue</span>
+<span class="text-xl font-extrabold">17</span>
+<div class="w-1 h-1 bg-slate-900 rounded-full mt-1"></div>
+</button>
+<!-- Day 3 -->
+<button class="flex-shrink-0 w-14 h-20 flex flex-col items-center justify-center rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary transition-colors">
+<span class="text-[10px] uppercase font-bold text-slate-400">Wed</span>
+<span class="text-lg font-bold">18</span>
+</button>
+<!-- Day 4 -->
+<button class="flex-shrink-0 w-14 h-20 flex flex-col items-center justify-center rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary transition-colors">
+<span class="text-[10px] uppercase font-bold text-slate-400">Thu</span>
+<span class="text-lg font-bold">19</span>
+</button>
+<!-- Day 5 -->
+<button class="flex-shrink-0 w-14 h-20 flex flex-col items-center justify-center rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary transition-colors">
+<span class="text-[10px] uppercase font-bold text-slate-400">Fri</span>
+<span class="text-lg font-bold">20</span>
+</button>
+</div>
+</section>
+<!-- Time Slots -->
+<section class="space-y-6">
+<!-- Morning -->
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-icons text-sm text-slate-400">light_mode</span>
+<h3 class="text-xs font-bold uppercase tracking-widest text-slate-400">Morning Slots</h3>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">09:00</button>
+<button class="p-3 text-sm font-semibold rounded-lg bg-primary/10 border border-primary text-primary">09:45</button>
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">10:30</button>
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-100 dark:bg-slate-800 border-transparent text-slate-400 cursor-not-allowed line-through">11:15</button>
+</div>
+</div>
+<!-- Afternoon -->
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-icons text-sm text-slate-400">wb_sunny</span>
+<h3 class="text-xs font-bold uppercase tracking-widest text-slate-400">Afternoon Slots</h3>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">13:00</button>
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">14:30</button>
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">15:15</button>
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">16:00</button>
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">17:00</button>
+</div>
+</div>
+<!-- Evening -->
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-icons text-sm text-slate-400">nights_stay</span>
+<h3 class="text-xs font-bold uppercase tracking-widest text-slate-400">Evening Slots</h3>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">18:30</button>
+<button class="p-3 text-sm font-semibold rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-primary transition-all">19:15</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer / Summary -->
+<footer class="p-6 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between mb-4">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-slate-400">Selection Summary</span>
+<span class="text-sm font-bold">Glow Facial &amp; Massage</span>
+<span class="text-xs text-slate-500">Oct 17 • 09:45 AM</span>
+</div>
+<div class="text-right">
+<span class="text-lg font-extrabold text-primary">$120</span>
+<span class="block text-[10px] text-slate-400">60 mins</span>
+</div>
+</div>
+<button class="w-full bg-primary py-4 rounded-xl font-bold text-slate-900 shadow-xl shadow-primary/30 hover:shadow-primary/40 active:scale-[0.98] transition-all flex items-center justify-center gap-2 group">
+                Continue to Payment
+                <span class="material-icons text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</footer>
+</div>
+<!-- Background Decoration -->
+<div class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none opacity-20 overflow-hidden">
+<div class="absolute top-[-10%] right-[-10%] w-[500px] h-[500px] bg-primary/20 blur-[100px] rounded-full"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-[400px] h-[400px] bg-primary/10 blur-[80px] rounded-full"></div>
+</div>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e2e8f0;
+            border-radius: 10px;
+        }
+        .dark .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #334155;
+        }
+    </style>
+</body></html>
